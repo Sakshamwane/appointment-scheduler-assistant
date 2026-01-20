@@ -1,0 +1,7 @@
+{
+    "name": "Health Check",
+    "request": {
+        "method": "GET",
+        "url": "http://localhost:3000/api/appointment/health"
+    }
+}
