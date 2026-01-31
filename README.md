@@ -143,6 +143,5 @@ ngrok http 3000
 ```
 
 ---
-
-**Submission:** PLUM HQ SDE Intern Assignment  
+ 
 **Date:** January 20, 2026
